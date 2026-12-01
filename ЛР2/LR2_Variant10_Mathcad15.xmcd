@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <?validation-md5-digest ebdb0965e97f05f722d00c5f42f3516b?>
-<worksheet version="3.0.3" xmlns="http://schemas.mathsoft.com/worksheet30" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ws="http://schemas.mathsoft.com/worksheet30" xmlns:ml="http://schemas.mathsoft.com/math30" xmlns:u="http://schemas.mathsoft.com/units10" xmlns:p="http://schemas.mathsoft.com/provenance10">
+<worksheet xmlns="http://schemas.mathsoft.com/worksheet30" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ws="http://schemas.mathsoft.com/worksheet30" xmlns:ml="http://schemas.mathsoft.com/math30" xmlns:u="http://schemas.mathsoft.com/units10" xmlns:p="http://schemas.mathsoft.com/provenance10" version="3.0.3">
 	<pointReleaseData/>
 	<metadata>
 		<generator>Mathcad Professional 14.1</generator>
@@ -95,7 +95,7 @@
 		</region>
 		<region region-id="103" left="24" top="123" width="47.25" height="18.75" align-x="37.5" align-y="138" show-border="false" show-highlight="false" is-protected="false" z-order="103" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:define warning="WarnRedefinedBIUnit" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30" warning="WarnRedefinedBIUnit">
 					<ml:id xml:space="preserve">R</ml:id>
 					<ml:apply>
 						<ml:mult/>
@@ -163,7 +163,7 @@
 		</region>
 		<region region-id="107" left="24" top="291" width="24.75" height="12.75" align-x="36" align-y="300" show-border="false" show-highlight="false" is-protected="false" z-order="107" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:define warning="WarnRedefinedBIUnit" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30" warning="WarnRedefinedBIUnit">
 					<ml:id xml:space="preserve">S</ml:id>
 					<ml:real>2</ml:real>
 				</ml:define>
@@ -255,7 +255,7 @@
 		</region>
 		<region region-id="115" left="354" top="591" width="68.25" height="18.75" align-x="372" align-y="606" show-border="false" show-highlight="false" is-protected="false" z-order="115" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">tau</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.0001</ml:real>
@@ -266,7 +266,7 @@
 		</region>
 		<region region-id="116" left="24" top="617.25" width="75.75" height="42.75" align-x="36.75" align-y="648" show-border="false" show-highlight="false" is-protected="false" z-order="116" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:define warning="WarnRedefinedBIUnit" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30" warning="WarnRedefinedBIUnit">
 					<ml:id xml:space="preserve">T</ml:id>
 					<ml:apply>
 						<ml:div/>
@@ -290,7 +290,7 @@
 		</region>
 		<region region-id="117" left="354" top="639" width="90.75" height="18.75" align-x="365.25" align-y="654" show-border="false" show-highlight="false" is-protected="false" z-order="117" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">T</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.0020262570034384714</ml:real>
@@ -318,7 +318,7 @@
 		</region>
 		<region region-id="119" left="354" top="693" width="57.75" height="12.75" align-x="364.5" align-y="702" show-border="false" show-highlight="false" is-protected="false" z-order="119" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">k</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.95296899676836566</ml:real>
@@ -349,7 +349,7 @@
 		</region>
 		<region region-id="121" left="354" top="741" width="66.75" height="12.75" align-x="369" align-y="750" show-border="false" show-highlight="false" is-protected="false" z-order="121" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">d2</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.2092122816696268</ml:real>
@@ -360,7 +360,7 @@
 		</region>
 		<region region-id="122" left="24" top="789" width="78.75" height="12.75" align-x="36" align-y="798" show-border="false" show-highlight="false" is-protected="false" z-order="122" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:define warning="WarnRedefinedBIUnit" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30" warning="WarnRedefinedBIUnit">
 					<ml:id xml:space="preserve">g</ml:id>
 					<ml:apply>
 						<ml:minus/>
@@ -376,7 +376,7 @@
 		</region>
 		<region region-id="123" left="354" top="789" width="62.25" height="12.75" align-x="364.5" align-y="798" show-border="false" show-highlight="false" is-protected="false" z-order="123" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">g</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.034074173710931688</ml:real>
@@ -412,7 +412,7 @@
 		</region>
 		<region region-id="125" left="354" top="831" width="93" height="18.75" align-x="366" align-y="846" show-border="false" show-highlight="false" is-protected="false" z-order="125" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Q</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>22619467105.846512</ml:real>
@@ -443,7 +443,7 @@
 		</region>
 		<region region-id="127" left="354" top="891" width="66.75" height="12.75" align-x="369" align-y="900" show-border="false" show-highlight="false" is-protected="false" z-order="127" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">d3</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>88.869077022415382</ml:real>
@@ -467,7 +467,7 @@
 		</region>
 		<region region-id="129" left="354" top="939" width="85.5" height="12.75" align-x="383.25" align-y="948" show-border="false" show-highlight="false" is-protected="false" z-order="129" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">dtotal</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>89.078289304085</ml:real>
@@ -498,7 +498,7 @@
 		</region>
 		<region region-id="131" left="354" top="987" width="86.25" height="12.75" align-x="379.5" align-y="996" show-border="false" show-highlight="false" is-protected="false" z-order="131" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">dmax</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>103.67976785294594</ml:real>
@@ -546,7 +546,7 @@
 		</region>
 		<region region-id="133" left="354" top="1035" width="76.5" height="12.75" align-x="378.75" align-y="1044" show-border="false" show-highlight="false" is-protected="false" z-order="133" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Smin</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.069323764903789414</ml:real>
@@ -573,7 +573,7 @@
 		</region>
 		<region region-id="135" left="354" top="1083" width="73.5" height="12.75" align-x="375.75" align-y="1092" show-border="false" show-highlight="false" is-protected="false" z-order="135" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Dlin</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.21686632572078668</ml:real>
@@ -611,7 +611,7 @@
 		</region>
 		<region region-id="137" left="354" top="1125" width="119.25" height="18.75" align-x="389.25" align-y="1140" show-border="false" show-highlight="false" is-protected="false" z-order="137" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Dquant</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>0.00196078431372549</ml:real>
@@ -620,13 +620,21 @@
 			</math>
 			<rendering item-idref="34"/>
 		</region>
-		<region region-id="138" left="24" top="1171.5" width="110.25" height="20.25" align-x="51.75" align-y="1188" show-border="false" show-highlight="false" is-protected="false" z-order="138" background-color="inherit" tag="">
+		<region region-id="201" left="24" top="1171.5" width="93" height="17" align-x="49" align-y="1188.0" show-border="false" show-highlight="false" is-protected="false" z-order="201" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false"><ml:define><ml:id xml:space="preserve">Tdisc</ml:id><ml:id xml:space="preserve">Tc</ml:id></ml:define></math></region>
+		<region region-id="202" left="354" top="1185" width="114" height="15" align-x="379" align-y="1194.0" show-border="false" show-highlight="false" is-protected="false" z-order="202" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false"><ml:eval placeholderMultiplicationStyle="default"><ml:id xml:space="preserve">Tdisc</ml:id><ml:result><ml:real>1e-05</ml:real></ml:result></ml:eval></math></region>
+		<region region-id="203" left="24" top="1224" width="162" height="30" align-x="49" align-y="1240.5" show-border="false" show-highlight="false" is-protected="false" z-order="203" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false"><ml:define><ml:id xml:space="preserve">Dtime</ml:id><ml:apply><ml:mult/><ml:apply><ml:div/><ml:apply><ml:pow/><ml:id xml:space="preserve">Tdisc</ml:id><ml:real>2</ml:real></ml:apply><ml:real>8</ml:real></ml:apply><ml:apply><ml:div/><ml:apply><ml:pow/><ml:id xml:space="preserve">w</ml:id><ml:real>2</ml:real></ml:apply><ml:real>2</ml:real></ml:apply></ml:apply></ml:define></math></region>
+		<region region-id="204" left="354" top="1237.5" width="138" height="17" align-x="379" align-y="1246.5" show-border="false" show-highlight="false" is-protected="false" z-order="204" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false"><ml:eval placeholderMultiplicationStyle="default"><ml:id xml:space="preserve">Dtime</ml:id><ml:result><ml:real>0.00616850275068085</ml:real></ml:result></ml:eval></math></region>
+		<region region-id="138" left="24" top="1285.5" width="110.25" height="20.25" align-x="51.75" align-y="1302" show-border="false" show-highlight="false" is-protected="false" z-order="138" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
 					<ml:id xml:space="preserve">Dmin</ml:id>
 					<ml:apply>
 						<ml:sqrt/>
-						<ml:apply>
+						<ml:apply><ml:plus/><ml:apply>
 							<ml:plus/>
 							<ml:apply>
 								<ml:pow/>
@@ -639,23 +647,23 @@
 								<ml:real>2</ml:real>
 							</ml:apply>
 						</ml:apply>
-					</ml:apply>
+					<ml:apply><ml:pow/><ml:id xml:space="preserve">Dtime</ml:id><ml:real>2</ml:real></ml:apply></ml:apply></ml:apply>
 				</ml:define>
 			</math>
 			<rendering item-idref="35"/>
 		</region>
-		<region region-id="139" left="354" top="1185" width="78" height="12.75" align-x="380.25" align-y="1194" show-border="false" show-highlight="false" is-protected="false" z-order="139" background-color="inherit" tag="">
+		<region region-id="139" left="354" top="1299" width="78" height="12.75" align-x="380.25" align-y="1308" show-border="false" show-highlight="false" is-protected="false" z-order="139" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Dmin</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
-						<ml:real>0.21687518969849753</ml:real>
+						<ml:real>0.2169628962125655</ml:real>
 					</result>
 				</ml:eval>
 			</math>
 			<rendering item-idref="36"/>
 		</region>
-		<region region-id="140" left="24" top="1227" width="89.25" height="12.75" align-x="67.5" align-y="1236" show-border="false" show-highlight="false" is-protected="false" z-order="140" background-color="inherit" tag="">
+		<region region-id="140" left="24" top="1341" width="89.25" height="12.75" align-x="67.5" align-y="1350" show-border="false" show-highlight="false" is-protected="false" z-order="140" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
 					<ml:id xml:space="preserve">Dpercent</ml:id>
@@ -668,18 +676,18 @@
 			</math>
 			<rendering item-idref="37"/>
 		</region>
-		<region region-id="141" left="354" top="1233" width="93.75" height="12.75" align-x="396" align-y="1242" show-border="false" show-highlight="false" is-protected="false" z-order="141" background-color="inherit" tag="">
+		<region region-id="141" left="354" top="1347" width="93.75" height="12.75" align-x="396" align-y="1356" show-border="false" show-highlight="false" is-protected="false" z-order="141" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Dpercent</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
-						<ml:real>21.687518969849755</ml:real>
+						<ml:real>21.69628962125655</ml:real>
 					</result>
 				</ml:eval>
 			</math>
 			<rendering item-idref="38"/>
 		</region>
-		<region region-id="142" left="24" top="1268.25" width="60.75" height="27.75" align-x="54" align-y="1284" show-border="false" show-highlight="false" is-protected="false" z-order="142" background-color="inherit" tag="">
+		<region region-id="142" left="24" top="1382.25" width="60.75" height="27.75" align-x="54" align-y="1398" show-border="false" show-highlight="false" is-protected="false" z-order="142" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
 					<ml:id xml:space="preserve">Sratio</ml:id>
@@ -692,9 +700,9 @@
 			</math>
 			<rendering item-idref="39"/>
 		</region>
-		<region region-id="143" left="354" top="1281" width="84.75" height="12.75" align-x="382.5" align-y="1290" show-border="false" show-highlight="false" is-protected="false" z-order="143" background-color="inherit" tag="">
+		<region region-id="143" left="354" top="1395" width="84.75" height="12.75" align-x="382.5" align-y="1404" show-border="false" show-highlight="false" is-protected="false" z-order="143" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:id xml:space="preserve">Sratio</ml:id>
 					<result xmlns="http://schemas.mathsoft.com/math30">
 						<ml:real>28.8501353435678</ml:real>
@@ -703,19 +711,19 @@
 			</math>
 			<rendering item-idref="40"/>
 		</region>
-		<region region-id="144" left="24" top="1334.25" width="560.25" height="12" align-x="33.75" align-y="1344" show-border="false" show-highlight="false" is-protected="false" z-order="144" background-color="inherit" tag="">
+		<region region-id="144" left="24" top="1448.25" width="560.25" height="12" align-x="33.75" align-y="1458" show-border="false" show-highlight="false" is-protected="false" z-order="144" background-color="inherit" tag="">
 			<text use-page-width="false" push-down="false" lock-width="true">
 				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Проверка условий реализуемости: 1 - условие выполнено, 0 - нет</p>
 			</text>
 		</region>
-		<region region-id="145" left="24" top="1382.25" width="560.25" height="12" align-x="33.75" align-y="1392" show-border="false" show-highlight="false" is-protected="false" z-order="145" background-color="inherit" tag="">
+		<region region-id="145" left="24" top="1496.25" width="560.25" height="12" align-x="33.75" align-y="1506" show-border="false" show-highlight="false" is-protected="false" z-order="145" background-color="inherit" tag="">
 			<text use-page-width="false" push-down="false" lock-width="true">
 				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">1. Площадь антенны достаточна</p>
 			</text>
 		</region>
-		<region region-id="146" left="354" top="1383" width="60" height="12.75" align-x="396" align-y="1392" show-border="false" show-highlight="false" is-protected="false" z-order="146" background-color="inherit" tag="">
+		<region region-id="146" left="354" top="1497" width="60" height="12.75" align-x="396" align-y="1506" show-border="false" show-highlight="false" is-protected="false" z-order="146" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:apply>
 						<ml:greaterOrEqual/>
 						<ml:id xml:space="preserve">S</ml:id>
@@ -728,14 +736,14 @@
 			</math>
 			<rendering item-idref="41"/>
 		</region>
-		<region region-id="147" left="24" top="1436.25" width="560.25" height="12" align-x="33.75" align-y="1446" show-border="false" show-highlight="false" is-protected="false" z-order="147" background-color="inherit" tag="">
+		<region region-id="147" left="24" top="1550.25" width="560.25" height="12" align-x="33.75" align-y="1560" show-border="false" show-highlight="false" is-protected="false" z-order="147" background-color="inherit" tag="">
 			<text use-page-width="false" push-down="false" lock-width="true">
 				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">2. Затухание не превышает допустимое</p>
 			</text>
 		</region>
-		<region region-id="148" left="354" top="1437" width="79.5" height="12.75" align-x="415.5" align-y="1446" show-border="false" show-highlight="false" is-protected="false" z-order="148" background-color="inherit" tag="">
+		<region region-id="148" left="354" top="1551" width="79.5" height="12.75" align-x="415.5" align-y="1560" show-border="false" show-highlight="false" is-protected="false" z-order="148" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:apply>
 						<ml:lessOrEqual/>
 						<ml:id xml:space="preserve">dtotal</ml:id>
@@ -748,14 +756,14 @@
 			</math>
 			<rendering item-idref="42"/>
 		</region>
-		<region region-id="149" left="24" top="1490.25" width="560.25" height="12" align-x="33.75" align-y="1500" show-border="false" show-highlight="false" is-protected="false" z-order="149" background-color="inherit" tag="">
+		<region region-id="149" left="24" top="1604.25" width="560.25" height="12" align-x="33.75" align-y="1614" show-border="false" show-highlight="false" is-protected="false" z-order="149" background-color="inherit" tag="">
 			<text use-page-width="false" push-down="false" lock-width="true">
-				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">3. Нижняя оценка общей погрешности не превышает 2,5%</p>
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">3. Минимальная общая погрешность не превышает 2,5%</p>
 			</text>
 		</region>
-		<region region-id="150" left="354" top="1491" width="75.75" height="12.75" align-x="411.75" align-y="1500" show-border="false" show-highlight="false" is-protected="false" z-order="150" background-color="inherit" tag="">
+		<region region-id="150" left="354" top="1605" width="75.75" height="12.75" align-x="411.75" align-y="1614" show-border="false" show-highlight="false" is-protected="false" z-order="150" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
-				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+				<ml:eval xmlns:ml="http://schemas.mathsoft.com/math30" placeholderMultiplicationStyle="default">
 					<ml:apply>
 						<ml:lessOrEqual/>
 						<ml:id xml:space="preserve">Dmin</ml:id>
@@ -768,9 +776,9 @@
 			</math>
 			<rendering item-idref="43"/>
 		</region>
-		<region region-id="153" left="24" top="1532.25" width="560.25" height="48" align-x="33.75" align-y="1542" show-border="false" show-highlight="false" is-protected="false" z-order="153" background-color="inherit" tag="">
+		<region region-id="153" left="24" top="1646.25" width="560.25" height="48" align-x="33.75" align-y="1656" show-border="false" show-highlight="false" is-protected="false" z-order="153" background-color="inherit" tag="">
 			<text use-page-width="false" push-down="false" lock-width="true">
-				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">В результате расчётов установлено, что площадь приёмной антенны достаточна, а затухание сигнала находится в допустимых пределах. Однако минимальная общая погрешность передачи составляет 21,69% при допустимом значении 2,5%. Следовательно, заданная технология информационного обмена не обеспечивает требуемое качество передачи информации.</p>
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">В результате расчётов установлено, что площадь приёмной антенны достаточна, а затухание сигнала находится в допустимых пределах. При минимальном периоде дискретизации 10^-5 с нижняя оценка общей погрешности составляет 21,70% при допустимом значении 2,5%. Следовательно, требования к качеству передачи не выполняются.</p>
 			</text>
 		</region>
 	</regions>
